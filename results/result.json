@@ -1,0 +1,17 @@
+{
+ "name": "dgen_instructpix2pix",
+ "group": "GEN2",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "edit moves toward the instruction",
+ "metric": "CLIP gain",
+ "value": 0.0335,
+ "chance": 0.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.03,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-16 07:19",
+ "notes": "timbrooks/instruct-pix2pix"
+}
